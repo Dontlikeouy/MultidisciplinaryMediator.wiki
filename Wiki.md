@@ -5,12 +5,12 @@
 ### Кнопка «обновить»
 Обновляет выбранную вкладку.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/fd1f933a3f1cdc3360ded2c8060d0e6d8f7e063b/Images/update.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/update.svg)
 
 ### Кнопка «настройки»
 Открывает отдельное окно для настройки действий/модулей выбранной базы данных.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/settings.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/settings.svg)
 
 ## **Кнопки на странице «настройки»**
 Данные кнопки становятся доступны при переходе в отдельном окно «настройки».
@@ -22,22 +22,22 @@
 * Запрос — выполняется при загрузке страницы
 * Событие — выполняется при нажатии на выпадающий список или кнопку
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/forward.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/forward.svg)
 
 ### Кнопка «предыдущая страница»
 Перемещает пользователя на предыдущий модуль. После счётчик обновляет номер текущей страницы, переместив его на одну позицию назад. Если пользователь достиг минимальной страницы, то кнопка становится неактивной.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/back.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/back.svg)
 
 ### Кнопка «удалить модуль»
 Удаляет без возможности восстановления текущий модуль. После счёт обновляет максимальное количество модулей, переместив его на одну позицию назад.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/delete_module.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/delete_module.svg)
 
 ### Кнопка «вниз»
 Меняет местами текущий и предыдущий модуль. После счётчик обновляет номер текущей страницы, переместив его на одну позицию назад.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/down.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/down.svg)
 
 -- Пример --
 
@@ -52,7 +52,7 @@
 ### Кнопка «вверх»
 Меняет местами текущий и следующий модуль. После счётчик обновляет номер текущей страницы, переместив его на одну позицию вперед.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/dabd3071116af84e33ed35c027537a1b710ec603/Images/up.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/up.svg)
 
 -- Пример --
 
@@ -71,12 +71,12 @@
 – расшифровать значения столбцов из предыдущего запроса;
 – вывести значения столбца(ов) из предыдущего запроса.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/0a3963e19ab94f424c34d5bb3bce219efd3c6a24/Images/add.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/add.svg)
 
 ### Кнопка «сохранить»
 Сохраняет все изменения.
 
-![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/a57bfd893676c68042b5d7aa5adc3e0c563d00c7/Images/save.svg)
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/save.svg)
 
 ### Кнопка «закрыть настройки»
 Закрывает окно настройки.
