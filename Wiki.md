@@ -83,14 +83,26 @@
 
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
 
-## **Кнопки располагающиеся в «действие»**
+## **Кнопки располагающееся в «действие»**
 
-### Кнопка «удалить действие»
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/112abdb14da2ea057a2418c578b7340eb43e1f8d/Images/page/actions.jpg)
+
+### Кнопка «добавить действие в модуль»
+Добавляет действие в набор действий через всплывающие окно.
+
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/add.svg)
 
 ### Кнопка «удалить действие»
-Удаляет без возможности восстановления последний набор действий. 
+Удаляет последний действие в набор действий. 
 
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/112abdb14da2ea057a2418c578b7340eb43e1f8d/Images/delete_action.svg)
+
+### Кнопка «закрыть»
+Если соблюдается структура внутри модуля, то удаляет/закрывает набор действие.
+
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
+
+## **Кнопки на странице «настройка подключения к базе данных»**
 
 
 
