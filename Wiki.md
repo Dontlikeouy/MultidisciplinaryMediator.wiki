@@ -83,6 +83,10 @@
 
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
 
+## **Кнопки располагающиеся в «действие»**
+
+### Кнопка «удалить действие»
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/add.svg)
 
 ### Кнопка «удалить действие»
 Удаляет без возможности восстановления последний набор действий. 
