@@ -112,7 +112,6 @@
 ### Кнопка «добавить набор действий»
 Добавляет набор действий в модуль через вплывающие окно.
 
-
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/add.svg)
 
 ### Кнопка «сохранить»
@@ -121,7 +120,7 @@
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/save.svg)
 
 ### Кнопка «закрыть настройки»
-Закрывает окно настройки.
+Закрывает «окно настройки».
 
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
 
@@ -145,7 +144,18 @@
 ![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
 
 ## **Кнопки на странице «настройка подключения к базе данных»**
+Данные кнопки становятся доступны при переходе в отдельном окно «настройка подключения к базе данных».
 
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/f6503aa2f2cbb06f3c16f9f88123e23deeda68b5/Images/page/database.jpg)
 
+### Кнопка «сохранить»
+Сохраняет все изменения.
+
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/save.svg)
+
+### Кнопка «закрыть окно»
+Закрывает окно «настройка подключения к базе данных».
+
+![](https://github.com/Dontlikeouy/MultidisciplinaryMediator/blob/1f4cbccd90c4c3408056b9d93f3b6416db68f64a/Images/close.svg)
 
 
